@@ -24,3 +24,15 @@
 * POST   /api/reviews/:reviewId/images
 * PUT    /api/reviews/:reviewId
 * DELETE /api/reviews/:reviewId
+----------------------------------
+### bookings
+* GET /api/bookings/current
+* GET /api/spots/:spotId/bookings
+* POST /api/spots/:spotId/bookings
+* PUT /api/bookings/:bookingId
+* DELETE /api/bookings/:bookingId
+-------------------------------------
+### images
+* DELETE /api/spot-images/:imageId
+* DELETE /api/review-images/:imageId
+
