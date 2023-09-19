@@ -1,4 +1,3 @@
-## ROUTES ## 
 
 ### session ### 
 * GET  /api/session
