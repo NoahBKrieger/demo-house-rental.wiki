@@ -1,4 +1,4 @@
-Welcome to the backend-project wiki! So proud of my first ever application!
+Welcome to my demo-house-rental wiki! So proud of my first ever application!
 
 ## REFLECTION
 
