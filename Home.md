@@ -1,6 +1,12 @@
 # Welcome to the backend-project wiki! 
 # So proud of my first ever application!
 
+## REFLECTION
+
+some of the difficulties I had on this was in error handling. we had an example using "check" from sequelize-validator which wouldn't throw multiple errors for me. I ended up using only model validations and custom errors. 
+
+Booking routes and validations was something to figure out. Using the Date class seemed to be the best way to compare dates together. In the future I want to try converting to milliseconds.
+
 ## routes ## 
 
 ### session ### 
